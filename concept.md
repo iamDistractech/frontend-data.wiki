@@ -11,6 +11,7 @@ This subject will focus on expanding the idea by adding interactivity to the vis
 - [Goal](#goal)
 - [Overview](#overview)
 - [Stage 1: Bubble Chart](#stage-1-bubble-chart)
+			- [Layers](#layers)
 - [Stage 2: Creator Profiles](#stage-2-creator-profiles)
 
 
@@ -45,14 +46,19 @@ However the user will be able to drag the bubble chart, revealing new bubbles. M
 
 ![Apple Watch homescreen](images/other/homescreen.gif)
 
+
+##### Layers
+The bubbles all have the same color. This can change however depending on layers. The data contains some extra info about academic titles or gender. Selecting one of these layers will change the color of the bubbles that have the info. This could also have an option to remove those without color(filter)
+
 ##### Select <!-- omit in toc -->
 The user touches/selects the bubble which will show a small overlay with some quick facts/data. This will include a see more link, that links to [stage 2](#stage-2-creator-profiles)
 
 ![select](images/conceptSketches/select.png)
 
 ##### Hover <!-- omit in toc -->
-On non-touchscreens hovering over the bubble will also highlight the bubble and reveal some of the quick info in the bubble itself
+On non-touchscreens hovering over the bubble will also highlight the bubble and reveal some of the quick info in the bubble itself. This feature is optional.
 
 ![hover](images/conceptSketches/hover.png)
 
 ## Stage 2: Creator Profiles
+Will be added soon
