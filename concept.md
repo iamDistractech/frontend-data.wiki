@@ -11,7 +11,8 @@ This subject will focus on expanding the idea by adding interactivity to the vis
 - [Goal](#goal)
 - [Overview](#overview)
 - [Stage 1: Bubble Chart](#stage-1-bubble-chart)
-			- [Layers](#layers)
+	- [Zero state](#zero-state)
+	- [Interactive features](#interactive-features)
 - [Stage 2: Creator Profiles](#stage-2-creator-profiles)
 
 
@@ -26,7 +27,7 @@ The features from the concept are divided into stages.
 ## Stage 1: Bubble Chart
 
 
-### Zero state <!-- omit in toc -->
+### Zero state 
 The app starts on the homepage with a 'Zero State'. This is the initially loaded state, a state(or view) in which the user has not yet interacted with the app.  
 
 *Initial iteration*
@@ -36,7 +37,7 @@ The data needs to be loaded in, but this takes a bit of time. When the data is l
 Once loaded in it will look something like this: 
 ![ZeroState initial](images/conceptSketches/zeroState-initial.png)
 
-#### Interactive features <!-- omit in toc -->
+### Interactive features
 ##### Drag <!-- omit in toc -->
 Once the data is loaded in, the interactivity begins. 
 
@@ -44,10 +45,10 @@ There are a lot of creators, which means there will be a lot of bubbles. This pr
 
 However the user will be able to drag the bubble chart, revealing new bubbles. Much like the apps on on apple watch(the zoom is to be optional):
 
-![Apple Watch homescreen](images/other/homescreen.gif)
+![Apple Watch homescreen](images/other/applehomescreen.gif)
 
 
-##### Layers
+##### Layers <!-- omit in toc -->
 The bubbles all have the same color. This can change however depending on layers. The data contains some extra info about academic titles or gender. Selecting one of these layers will change the color of the bubbles that have the info. This could also have an option to remove those without color(filter)
 
 ##### Select <!-- omit in toc -->
