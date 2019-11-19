@@ -4,9 +4,10 @@
 ## Documentation 
 
 ### Concept
-* [Concept(under construction)](https://github.com/iSirThijs/frontend-data/wiki/concept)
+* [Overview](https://github.com/iSirThijs/frontend-data/wiki/concept)
+* [Stage 1](https://github.com/iSirThijs/frontend-data/wiki/concept_stage1)
 
-## Background information
+<!-- ### Background information -->
   
 
 ## Journal Frontend Data
