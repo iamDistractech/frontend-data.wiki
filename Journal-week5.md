@@ -31,3 +31,6 @@ I've also started on making the bubble chart dragable. ([#2](https://github.com/
 I've worked most of this day on completing the issues from the previous day. I discovered however that using the d3-drag library is not the right one, but d3-zoom is. This day was used to change the code to that.
 
 <!-- Related page(s) -->
+
+## Day 5
+Reworking the d3-drag library into zoom was more challenging than I anticipated. I've used this day to rework the drage into the zoom and pan library from d3
